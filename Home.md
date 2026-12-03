@@ -1,0 +1,1 @@
+AnthillProject is a game made in a custom game engine. Despite the fact that it isn't very much of a "game" as of right now, that will change as development progresses.
