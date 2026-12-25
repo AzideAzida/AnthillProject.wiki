@@ -1,1 +1,0 @@
-The SilkDotNetLocalClient class is a concrete implementation of [IClient](AnthillProject.Core.Client.IClient-interface). It uses [SkiaSharp](https://github.com/mono/SkiaSharp) and [Silk.NET](https://github.com/dotnet/Silk.NET/) for both rendering and windowing.
